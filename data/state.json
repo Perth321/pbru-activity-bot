@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "lastCheckedAt": "2026-12-17T22:59:44.467Z",
+  "lastCheckedAt": "2026-12-18T02:08:51.596Z",
   "notifiedIds": [
     "news:98de22105f65",
     "news:747bb2779b2d",
@@ -101,6 +101,8 @@
     "news:ef3c30ec5df4",
     "news:e973683f08eb",
     "home:749aadc12e37",
-    "ics:dc907b202cae"
+    "ics:dc907b202cae",
+    "news:50d88cf42571",
+    "news:bf6f58048ec2"
   ]
 }
